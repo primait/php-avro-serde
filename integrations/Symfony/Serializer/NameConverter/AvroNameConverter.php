@@ -7,9 +7,9 @@ namespace PrimaAssicurazioni\AvroSerializer\Integrations\Symfony\Serializer\Name
 use PrimaAssicurazioni\AvroSerializer\Integrations\Symfony\Serializer\AvroSerDeEncoder;
 use PrimaAssicurazioni\AvroSerializer\Objects\Schema\AttributeName;
 use PrimaAssicurazioni\AvroSerializer\Objects\Schema\Generation\SchemaAttributeReader;
-use Symfony\Component\Serializer\NameConverter\AdvancedNameConverterInterface;
+use Symfony\Component\Serializer\NameConverter\NameConverterInterface;
 
-class AvroNameConverter implements AdvancedNameConverterInterface
+class AvroNameConverter implements NameConverterInterface
 {
     private SchemaAttributeReader $attributeReader;
 
@@ -28,8 +28,8 @@ class AvroNameConverter implements AdvancedNameConverterInterface
      */
     public function normalize(
         string $propertyName,
-        string $class = null,
-        string $format = null,
+        ?string $class = null,
+        ?string $format = null,
         array $context = []
     ): string {
         return $this
@@ -102,8 +102,8 @@ class AvroNameConverter implements AdvancedNameConverterInterface
      */
     public function denormalize(
         string $propertyName,
-        string $class = null,
-        string $format = null,
+        ?string $class = null,
+        ?string $format = null,
         array $context = []
     ): string {
         return $this
