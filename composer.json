@@ -29,7 +29,7 @@
   "require": {
     "php": "^8.3",
     "beberlei/assert": "^2.9.9|~3.0",
-    "prima-assicurazioni/confluent-schema-registry-api": "dev-master#8fbaeec5521907df1302839d14265a6a12b917b5",
+    "prima-assicurazioni/confluent-schema-registry-api": "^1.1",
     "guzzlehttp/promises": "^2.0|^3.0",
     "widmogrod/php-functional": "^6.0|^7.0",
     "apache/avro": "dev-main#c499eefb48aa2db906c7bca14a047223806f36db"
